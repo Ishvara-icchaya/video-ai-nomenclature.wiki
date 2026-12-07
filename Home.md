@@ -37,7 +37,7 @@ The usual conversation is:
 Why packets can go wrong
 Over UDP, packets can arrive late, out of order, or not at all. A missing packet shows up as a smeared or blocky patch in the picture. Over TCP nothing is lost, but delay can build up. Knowing this helps when students ask 'why does my video glitch?'. It is usually the network, not the AI.
 
-Step 2: Decoding compressed video
+<h2><span>Step 2: Decoding compressed video</h2></span>
 Why video is compressed
 A single uncompressed 1080p frame in 8-bit NV12 is about 3.11 MB. At 25 frames per second, one camera would send about 78 MB every second, or 622 Mb/s before network overhead. Cameras use codecs such as H.264 or H.265 (HEVC) to reduce the amount of data they send.
 How compression works
@@ -74,6 +74,9 @@ Digital video typically uses Y′CbCr, often called YUV in software. The Y compo
 We generally see fine brightness detail more readily than fine color detail. So video can keep luma at full resolution and store chroma on a smaller grid. This is called chroma subsampling. Think of dark lettering on a colored sign. The luma can still carry the sharp outline of the letters even when the color is sampled more sparsely. [Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering?utm_source=chatgpt.com)
 2. How 4:2:0 becomes a 2 × 2 block
 Start with a reference grid four pixels wide and two rows tall. In this diagram, each colored tile represents one U value and one V value.
+
+<img width="1000" height="490" alt="image" src="https://github.com/user-attachments/assets/ebb7f9a7-2cee-4484-abcb-4aba5e451355" />
+
 
 Number in 4:2:0	How to read it
 4	The reference width is four pixels. Both rows have four Y values, giving eight Y values in total.
