@@ -22,7 +22,7 @@ Resolution | Pixel dimensions | NV12 per frame | RGB per frame
 4K UHD | 3,840 × 2,160 | 12.44 MB | 24.88 MB
 8K UHD | 7,680 × 4,320 | 49.77 MB | 99.53 MB
 
-Step 1: Receiving the stream with RTSP
+<h2><span>Step 1: Receiving the stream with RTSP</h2></span>
 What RTSP is
 RTSP (Real Time Streaming Protocol) is like a remote control for a video source. It lets us say 'describe the stream', 'start playing', 'pause' and 'stop'. A typical address looks like this:
 rtsp://192.168.1.20:554/stream1
